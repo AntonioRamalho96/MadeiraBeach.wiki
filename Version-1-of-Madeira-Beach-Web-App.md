@@ -1,2 +1,3 @@
-In this first version, most important is the flag status and the option to regular app user to update status
-![image](https://github.com/AntonioRamalho96/MadeiraBeach/assets/98529920/15330513-8624-41db-9487-e589658da26b)
+In this first version, the most important is the flag status and the option for regular app users to update the status
+
+![image](https://github.com/AntonioRamalho96/MadeiraBeach/assets/98529920/e5babf73-12cd-4b18-adb7-a87f48c3453d)
